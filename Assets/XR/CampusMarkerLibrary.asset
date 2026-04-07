@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: CampusMarkerLibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 5741009754937875905
+  m_GuidHigh: 15753351175412501377
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5504620648419219113
+      m_GuidHigh: 9583178805805092504
+    m_SerializedTextureGuid:
+      m_GuidLow: 321142303975600176
+      m_GuidHigh: 7283086113665796699
+    m_Size: {x: 0.15, y: 0.14972094}
+    m_SpecifySize: 1
+    m_Name: marker_entrance
+    m_Texture: {fileID: 2800000, guid: 56d0f030ed3904745b4aa1a13bb81265, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5166540341026921750
+      m_GuidHigh: 10114320130881147272
+    m_SerializedTextureGuid:
+      m_GuidLow: 15664799375407683851
+      m_GuidHigh: 15214938582567610472
+    m_Size: {x: 0.15, y: 0.15027882}
+    m_SpecifySize: 1
+    m_Name: marker_main_corridor
+    m_Texture: {fileID: 2800000, guid: 48ef990b8c09d96468e85355075226d3, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5218807368579411838
+      m_GuidHigh: 14787592949542634372
+    m_SerializedTextureGuid:
+      m_GuidLow: 10382047329163523493
+      m_GuidHigh: 4025498394363424360
+    m_Size: {x: 0.15, y: 0.15041822}
+    m_SpecifySize: 1
+    m_Name: marker_seminar_hall
+    m_Texture: {fileID: 2800000, guid: 1815b5a5710a901468eeef2f7671dd37, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5196441422997009816
+      m_GuidHigh: 5720399657715507869
+    m_SerializedTextureGuid:
+      m_GuidLow: 3334049662410805289
+      m_GuidHigh: 9897895703056594891
+    m_Size: {x: 0.15, y: 0.15041822}
+    m_SpecifySize: 1
+    m_Name: marker_canteen
+    m_Texture: {fileID: 2800000, guid: df81d029ec802e44cbb78d5cb3635c89, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5313283188851999036
+      m_GuidHigh: 12994647544245788857
+    m_SerializedTextureGuid:
+      m_GuidLow: 5063422294368190759
+      m_GuidHigh: 12386696412541391082
+    m_Size: {x: 0.15, y: 0.15027882}
+    m_SpecifySize: 1
+    m_Name: marker_stairs
+    m_Texture: {fileID: 2800000, guid: e39c0127e3bf4644ea90227ac262e6ab, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5619882798741742534
+      m_GuidHigh: 17677644950568592791
+    m_SerializedTextureGuid:
+      m_GuidLow: 8337452312512343596
+      m_GuidHigh: 7675503124878164280
+    m_Size: {x: 0.15, y: 0.15069833}
+    m_SpecifySize: 1
+    m_Name: marker_lift
+    m_Texture: {fileID: 2800000, guid: 5b0eae2c94b473b43881c3ee6cdd846a, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5256911963852485243
+      m_GuidHigh: 16105513266194898318
+    m_SerializedTextureGuid:
+      m_GuidLow: 8612138216097982161
+      m_GuidHigh: 5532396997943620024
+    m_Size: {x: 0.15, y: 0.15055814}
+    m_SpecifySize: 1
+    m_Name: marker_cse_2nd
+    m_Texture: {fileID: 2800000, guid: 171626d176147784b8f1ddfac105c74c, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 5374716712466644619
+      m_GuidHigh: 12984355399017803196
+    m_SerializedTextureGuid:
+      m_GuidLow: 9012862942861256236
+      m_GuidHigh: 10816473935604647576
+    m_Size: {x: 0.15, y: 0.15027855}
+    m_SpecifySize: 1
+    m_Name: marker_cse_3rd
+    m_Texture: {fileID: 2800000, guid: 2686e62c1f187d149886fc7dbcd51b96, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4784955262467440303
+      m_GuidHigh: 5105230163575638146
+    m_SerializedTextureGuid:
+      m_GuidLow: 2964750626716792974
+      m_GuidHigh: 5994279173026365977
+    m_Size: {x: 0.15, y: 0.15041822}
+    m_SpecifySize: 1
+    m_Name: marker_michael_lab
+    m_Texture: {fileID: 2800000, guid: b112388ee8fc29241942c21826f52f53, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4701041394177974934
+      m_GuidHigh: 2924690549730873252
+    m_SerializedTextureGuid:
+      m_GuidLow: 12566288159836217193
+      m_GuidHigh: 11842736727791902104
+    m_Size: {x: 0.15, y: 0.15}
+    m_SpecifySize: 1
+    m_Name: marker_hod_office
+    m_Texture: {fileID: 2800000, guid: 983c1f696c80ae64981d82f44eda59a4, type: 3}

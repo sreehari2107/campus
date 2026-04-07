@@ -1,0 +1,37 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Ll]ogs/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Build folders
+[Bb]uild/
+[Bb]uilds/
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.csproj
+*.sln
+
+# Unity version control
+/[Uu]ser[Ss]ettings/
+
+# Mac
+.DS_Store
+
+# Unity3D generated meta files
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# Unity3D generated file on crash reports
+sysinfo.txt
+
+# Builds
+*.apk
+*.aab
+*.unitypackage
